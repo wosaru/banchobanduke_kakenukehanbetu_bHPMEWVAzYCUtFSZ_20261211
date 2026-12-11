@@ -25,7 +25,7 @@ function judge(input) {
     }
   }
   if (lcd > current && has(previous, twoBack, threeBack)) {
-    const diff = lcd - current - previous - 13;
+    const diff = current + previous - lcd - 13;
     if (twoBack <= 35) {
       if (diff <= 32 && threeBack >= 185) return "駆け抜け後濃厚";
       if (diff >= 33 && diff <= 40 && threeBack >= 185) return "駆け抜け後の期待度大";
