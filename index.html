@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番長番付_駆け抜け判別ツール</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="tool">
+  <h1>番長番付_駆け抜け判別ツール</h1>
+  <section class="panel lcd-panel">
+    <label for="lcdGames">液晶G数</label>
+    <div class="field"><input id="lcdGames" type="number" min="0" step="1" inputmode="numeric" placeholder="—"><span>G</span></div>
+  </section>
+  <section class="panel history">
+    <h2>データ機G数</h2>
+    <div class="entry"><label for="dataNow">現在</label><div class="field"><input id="dataNow" type="number" min="0" step="1" inputmode="numeric" placeholder="—"><span>G</span></div></div>
+    <div class="entry"><label for="data1">前回</label><div class="field"><input id="data1" type="number" min="0" step="1" inputmode="numeric" placeholder="—"><span>G</span></div></div>
+    <div class="entry"><label for="data2">2回前</label><div class="field"><input id="data2" type="number" min="0" step="1" inputmode="numeric" placeholder="—"><span>G</span></div></div>
+    <div class="entry"><label for="data3">3回前</label><div class="field"><input id="data3" type="number" min="0" step="1" inputmode="numeric" placeholder="—"><span>G</span></div></div>
+  </section>
+  <section class="panel result-panel">
+    <h2>判別結果</h2>
+    <output id="result" data-state="unknown" aria-live="polite">不明</output>
+  </section>
+</main>
+</body>
+</html>
