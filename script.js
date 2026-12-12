@@ -34,7 +34,7 @@ function judge(input) {
       threeBack >= 185
     ) {
       // 駆け抜け後濃厚：条件③
-      if (diff <= 32) return "駆け抜け後濃厚";
+      if (diff <= 40 && previous >= 21 && twoBack <= 40) return "駆け抜け後ではない濃厚";
 
       // 駆け抜け後の期待度大：条件③
       if (diff >= 33 && diff <= 40) return "駆け抜け後の期待度大";
